@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MuchCoffee: меню, ціни, адреса, бронювання</title>
+<meta name="claude:search" content="Демо-сайт кав’ярні MuchCoffee у темному стилі: меню, ціни, адреса та бронювання столика, з анімацією перемикання вкладок. Coffee shop website with menu, price list and table booking.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css ">
+</head>
+<body>
+<svg class="bg-logo" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="100" cy="100" r="97"/><circle cx="100" cy="100" r="66"/>
+  <path d="M72 96h48v10a24 24 0 0 1-48 0zM120 100h4a9 9 0 0 1 0 18h-6M68 138h56M84 68c-5 7 5 11 0 20M96 62c-6 8 6 14 0 26M108 68c-5 7 5 11 0 20"/>
+  <path id="ring" d="M18 100a82 82 0 1 1 164 0a82 82 0 1 1-164 0" stroke="none"/>
+  <text fill="currentColor" stroke="none" font-family="Prata,Georgia,serif" font-size="19"><textPath href="#ring" textLength="505">MuchCoffee • кава та випічка • </textPath></text>
+</svg>
+<div class="wrap">
+<header>
+  <svg width="68" height="68" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path class="steam" d="M22 6c-4 5 4 8 0 14"/>
+    <path class="steam" d="M31 4c-4 5 4 8 0 16"/>
+    <path class="steam" d="M40 6c-4 5 4 8 0 14"/>
+    <path d="M12 28h38v10a18 18 0 0 1-18 18h-2a18 18 0 0 1-18-18zM50 32h2a7 7 0 0 1 0 14h-4M10 61h42"/>
+  </svg>
+  <h1><a href="#">MuchCoffee</a></h1>
+  <p>Кава та випічка щодня з 8:00 до 21:00</p>
+</header>
+<nav>
+  <a href="#menu">Меню</a><a href="#prices">Ціни</a><a href="#address">Адреса</a><a href="#booking">Бронювання</a>
+</nav>
+<main>
+<section data-view="menu" hidden>
+  <h2>Кава</h2>
+  <ul class="card">
+    <li>Еспресо<small>Щільний і яскравий, 30 мл</small></li>
+    <li>Капучино<small>Еспресо, молоко та ніжна пінка</small></li>
+    <li>Лате<small>Багато молока, м’який смак</small></li>
+    <li>Раф ванільний<small>Еспресо, вершки, ванільний цукор</small></li>
+    <li>Фільтр<small>Зерно дня, чистий смак</small></li>
+  </ul>
+  <h2>До кави</h2>
+  <ul class="card">
+    <li>Круасан<small>Вершковий, печемо зранку</small></li>
+    <li>Чизкейк<small>Класичний</small></li>
+    <li>Сендвіч<small>З куркою та свіжими овочами</small></li>
+  </ul>
+</section>
+<section data-view="prices" hidden>
+  <h2>Напої з молоком</h2>
+  <div class="card">
+    <table>
+      <thead><tr><th>Напій</th><th>S</th><th>M</th><th>L</th></tr></thead>
+      <tbody>
+        <tr><td>Капучино</td><td>65 ₴</td><td>80 ₴</td><td>95 ₴</td></tr>
+        <tr><td>Лате</td><td>70 ₴</td><td>85 ₴</td><td>100 ₴</td></tr>
+        <tr><td>Раф</td><td>90 ₴</td><td>105 ₴</td><td>120 ₴</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h2>Чорна кава та їжа</h2>
+  <ul class="card dots">
+    <li>Еспресо<i></i><b>45 ₴</b></li>
+    <li>Фільтр<i></i><b>60 ₴</b></li>
+    <li>Круасан<i></i><b>70 ₴</b></li>
+    <li>Чизкейк<i></i><b>110 ₴</b></li>
+    <li>Сендвіч<i></i><b>130 ₴</b></li>
+  </ul>
+</section>
+<section data-view="address" hidden>
+  <div class="card place">
+    <p class="big">Вул. Чорновола 52</p>
+    <p>Івано-Франківськ</p>
+    <p>Щодня 8:00–21:00</p>
+    <p>Телефон: <a href="tel:+380689280050">+380 68 928 00 50</a></p>
+    <p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=вулиця+Чорновола+52,+Івано-Франківськ" target="_blank" rel="noopener">Відкрити на мапі</a></p>
+  </div>
+</section>
+<section data-view="booking" hidden>
+  <h2>Забронювати стіл</h2>
+  <form id="f">
+    <label>Ім’я<input name="name" required autocomplete="name"></label>
+    <label>Телефон<input name="phone" type="tel" required autocomplete="tel"></label>
+    <label>Дата<input name="date" type="date" required></label>
+    <label>Час (з 8:00 до 20:00)<input name="time" type="time" min="08:00" max="20:00" required></label>
+    <label>Гостей<select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+    <button type="button" id="send">Забронювати стіл</button>
+    <output id="out"></output>
+  </form>
+</section>
+</main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
